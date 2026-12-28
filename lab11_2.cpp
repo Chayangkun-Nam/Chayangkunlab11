@@ -84,23 +84,7 @@ int main(){
                 yugiCards[2] = drawCard();
                 yugiScore = calScore(yugiCards[0],yugiCards[1],yugiCards[2]);;
                 cout << "Yugi draws the 3rd card!!!\n";
-                cout << "Yugi's 3rd card: ";
-                if(yugiCards[2] == 1){
-                    cout << "A";   
-                }
-                else if(yugiCards[2] == 11){
-                    cout << "J";   
-                }
-                else if(yugiCards[2] == 12){
-                    cout << "Q";   
-                }
-                else if(yugiCards[2] == 13){
-                    cout << "K";   
-                }
-                else{
-                    cout << yugiCards[2];
-                }
-                cout << "\n";
+                cout << "Yugi's 3rd card: " << cardNames[yugiCards[2]] << "\n";
                 cout << "Yugi's new score: " << yugiScore << "\n";
         }
         cout << "------------ Turn end -------------------\n";
